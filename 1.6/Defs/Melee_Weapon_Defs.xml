@@ -17,6 +17,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_BaseballBat</soundInteract>
         <costList>
             <WoodLog>30</WoodLog>
         </costList>
@@ -55,6 +56,7 @@
                 </capacities>
                 <power>14</power>
                 <cooldownTime>2</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Sledge_Wood</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -316,6 +318,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <WoodLog>20</WoodLog>
         </costList>
@@ -354,6 +357,7 @@
                 </capacities>
                 <power>9</power>
                 <cooldownTime>1.7</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_PoolCue</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -375,6 +379,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>20</Steel>
         </costList>
@@ -413,6 +418,7 @@
                 </capacities>
                 <power>16</power>
                 <cooldownTime>2.2</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_RebarClub</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -434,6 +440,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_RollingPin</soundInteract>
         <costList>
             <WoodLog>10</WoodLog>
         </costList>
@@ -472,6 +479,7 @@
                 </capacities>
                 <power>8</power>
                 <cooldownTime>1.5</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Sledge_Wood</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -552,6 +560,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>20</Steel>
         </costList>
@@ -590,6 +599,7 @@
                 </capacities>
                 <power>15</power>
                 <cooldownTime>1.8</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_GolfClub</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -611,6 +621,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>40</Steel>
             <WoodLog>10</WoodLog>
@@ -650,6 +661,7 @@
                 </capacities>
                 <power>22</power>
                 <cooldownTime>2.6</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Sledgehammer</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -671,6 +683,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <techLevel>Spacer</techLevel>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>60</Steel>
             <Plasteel>20</Plasteel>
@@ -715,6 +728,7 @@
                 </capacities>
                 <power>32</power>
                 <cooldownTime>2.8</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_SuperSledge</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -738,6 +752,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>25</Steel>
         </costList>
@@ -776,6 +791,7 @@
                 </capacities>
                 <power>16</power>
                 <cooldownTime>1.9</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Sword</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -916,6 +932,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Sword</soundInteract>
         <costList>
             <Steel>60</Steel>
         </costList>
@@ -954,6 +971,7 @@
                 </capacities>
                 <power>26</power>
                 <cooldownTime>2.6</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Sword</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -1102,6 +1120,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <techLevel>Spacer</techLevel>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>35</Steel>
             <Plasteel>10</Plasteel>
@@ -1145,6 +1164,7 @@
                 </capacities>
                 <power>22</power>
                 <cooldownTime>1.7</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Ripper</soundMeleeHit>
             </li>
         </tools>
         <comps>
@@ -1166,6 +1186,7 @@
         </graphicData>
         <uiIconScale>1.2</uiIconScale>
         <smeltable>false</smeltable><uiIconScale>1.2</uiIconScale>
+        <soundInteract>FCP_Sound_Interact_Melee_Generic</soundInteract>
         <costList>
             <Steel>30</Steel>
             <ComponentIndustrial>2</ComponentIndustrial>
@@ -1209,6 +1230,7 @@
                 </capacities>
                 <power>21</power>
                 <cooldownTime>2.1</cooldownTime>
+                <soundMeleeHit>FCP_Sound_Hit_Shishkebab</soundMeleeHit>
                 <extraMeleeDamages>
                     <li>
                         <def>Flame</def>
