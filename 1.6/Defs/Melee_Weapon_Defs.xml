@@ -695,9 +695,10 @@
             <Mass>6.0</Mass>
         </statBases>
         <equippedAngleOffset>-65</equippedAngleOffset>
-        <recipeMaker>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
+                <li>FCP_Research_Blueprint_SuperSledge</li>
             </researchPrerequisites>
             <skillRequirements>
                 <Crafting>8</Crafting>
@@ -1004,9 +1005,10 @@
             <Mass>3.5</Mass>
         </statBases>
         <equippedAngleOffset>-45</equippedAngleOffset>
-        <recipeMaker>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
             <researchPrerequisites>
                 <li>FCP_Research_Basic_Weapons_Manufacturing</li>
+                <li>FCP_Research_Blueprint_Chainsaw</li>
             </researchPrerequisites>
             <skillRequirements>
                 <Crafting>5</Crafting>
@@ -1067,9 +1069,10 @@
             <Mass>1.5</Mass>
         </statBases>
         <equippedAngleOffset>-45</equippedAngleOffset>
-        <recipeMaker>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
             <researchPrerequisites>
                 <li>FCP_Research_Basic_Weapons_Manufacturing</li>
+                <li>FCP_Research_Blueprint_MrHandyBuzzBlade</li>
             </researchPrerequisites>
             <skillRequirements>
                 <Crafting>5</Crafting>
@@ -1132,9 +1135,10 @@
             <Mass>1.8</Mass>
         </statBases>
         <equippedAngleOffset>-45</equippedAngleOffset>
-        <recipeMaker>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Weapons_Manufacturing</li>
+                <li>FCP_Research_Blueprint_Ripper</li>
             </researchPrerequisites>
             <skillRequirements>
                 <Crafting>7</Crafting>
@@ -1198,9 +1202,10 @@
             <Mass>2.5</Mass>
         </statBases>
         <equippedAngleOffset>-65</equippedAngleOffset>
-        <recipeMaker>
+        <recipeMaker MayRequire="Rick.FCP.Wastelanders">
             <researchPrerequisites>
                 <li>FCP_Research_Basic_Weapons_Manufacturing</li>
+                <li>FCP_Research_Blueprint_Shishkebab</li>
             </researchPrerequisites>
             <skillRequirements>
                 <Crafting>6</Crafting>
